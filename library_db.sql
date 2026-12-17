@@ -49,3 +49,14 @@ SELECT * FROM book;
 
 -- 10. Display all tables
 SHOW TABLES;
+
+
+
+-- LIBRARY DATABASE PRACTICAL
+-- Date: 17-12-2026
+
+-- 1. Create database
+CREATE DATABASE IF NOT EXISTS library_db;
+
+-- 2. Select database
+USE library_db;

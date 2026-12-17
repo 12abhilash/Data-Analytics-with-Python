@@ -102,3 +102,80 @@ SELECT * FROM orders;
 -- 18. Final database verification
 SHOW DATABASES;
 SHOW TABLES;
+
+
+-- STORE DATABASE PRACTICAL
+-- Date: 17-12-2026
+
+USE store_db;
+
+-- 1. Insert customers
+INSERT INTO customers (full_name, email, signup_date)
+VALUES ('ABC', 'ABC@EXAMPLE.COM', '2026-12-01');
+
+INSERT INTO customers (full_name, email, signup_date)
+VALUES ('EGH', 'efg@EXAMPLE.COM', '2026-02-01');
+
+-- 2. Insert products
+INSERT INTO products
+(product_name, category, price, stock_quantity)
+VALUES ('Wireless', 'Electronics', 25.50, 40);
+
+INSERT INTO products
+(product_name, category, price, stock_quantity)
+VALUES ('Wire', 'abc', 25.50, 40);
+
+-- 3. Insert orders
+INSERT INTO orders
+(customer_id, product_id, quantity)
+VALUES (1, 1, 1);
+
+INSERT INTO orders
+(customer_id, product_id, quantity)
+VALUES (1, 2, 1);
+
+-- 4. Display all customers
+SELECT * FROM customers;
+
+-- 5. Display all products
+SELECT * FROM products;
+
+-- 6. Display all orders
+SELECT * FROM orders;
+
+-- 7. Display product name and price
+SELECT product_name, price FROM products;
+
+-- 8. Update product price and stock
+UPDATE products
+SET price = 29.99, stock_quantity = 38
+WHERE product_id = 1;
+
+-- 9. Delete order
+DELETE FROM orders
+WHERE order_id = 3;
+
+-- 10. Insert desk lamp
+INSERT INTO products
+(product_name, category, price, stock_quantity)
+VALUES ('Desk Lamp', 'Home Office', 35.00, 20);
+
+-- 11. Insert a new customer
+INSERT INTO customers
+(full_name, email, signup_date)
+VALUES ('YOUR NAME', 'your@email.com', CURDATE());
+
+-- 12. Update customer active status
+UPDATE customers
+SET is_active = FALSE
+WHERE customer_id = 2;
+
+-- 13. Delete Coffee Mug
+DELETE FROM products
+WHERE product_name = 'Coffee Mug';
+
+-- 14. Final output
+SELECT * FROM customers;
+SELECT * FROM products;
+SELECT * FROM orders;
+
